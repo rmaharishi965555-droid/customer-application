@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shikhara AI Voice Agent &amp; IVRS | Intelligent Voice Communication</title>
+<meta name="description" content="AI-powered multilingual voice agent and IVRS platform for education, government and enterprise communication.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Noto+Sans+Telugu:wght@400;700&family=Noto+Sans+Devanagari:wght@400;700&family=Noto+Sans+Kannada:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="load" aria-label="Loading"><div></div></div><div id="prog"></div>
+<header><div class="wrap bar">
+<a class="brand" href="#top">SHIKHARA<small>AI Voice Agent &amp; Intelligent IVRS</small></a>
+<button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+<nav id="nav"><a href="#platform" data-i="n1">Platform</a><a href="#demo" data-i="n2">Watch AI in Action</a><a href="#dashboard" data-i="n3">Dashboard</a><a href="#pricing" data-i="n4">Pricing</a><a href="#faq" data-i="n5">FAQ</a><a href="#contact" data-i="n6">Contact</a></nav>
+<select id="lang" aria-label="Language"><option value="en">English</option><option value="te">తెలుగు</option><option value="hi">हिन्दी</option><option value="kn">ಕನ್ನಡ</option></select>
+<a class="btn hide-m" href="#contact" data-i="book">Book a Demo</a></div></header>
+
+<main id="top">
+<div id="hero"><div id="stage"><canvas id="cv" role="img" aria-label="Shikhara voice agent"></canvas>
+<div class="hcopy"><h1 data-i="h1">Every call.<br>Understood.<br>Every interaction.<br>Actionable.</h1>
+<p class="sub">Connect incoming calls to answers, teams and services through multilingual voice AI, keypad IVRS and your existing telephony infrastructure.</p>
+<div class="row"><a class="btn" href="#contact" data-i="book">Book a Demo</a><a class="btn alt" href="#platform" data-i="explore">Explore the Platform</a></div></div>
+<div class="hint" data-i="scroll">Scroll to explore</div><div class="hint" style="bottom:42px">Drag or use the arrow keys to turn the view</div></div></div>
+
+<section id="platform"><div class="wrap"><h2 data-i="h2a">One platform. Every conversation.</h2>
+<p class="sub">The voice agent interprets the enquiry and answers from the organization’s approved knowledge.</p>
+<div class="grid">
+<div class="card"><h3>AI Voice Agent</h3><p>Natural voice interactions with controlled actions and routing.</p></div>
+<div class="card"><h3>Multilingual Voice</h3><p>English, Telugu, Hindi and configured mixed-language calls.</p></div>
+<div class="card"><h3>IVR Builder</h3><p>Deterministic keypad menus with validation and fallback paths.</p></div>
+<div class="card"><h3>Queues &amp; Ring Groups</h3><p>Route callers across departments and available staff.</p></div>
+<div class="card"><h3>Call Recording</h3><p>Authorized playback, retention, download and deletion.</p></div>
+<div class="card"><h3>Voicemail &amp; Callbacks</h3><p>Capture missed enquiries and assign follow-up ownership.</p></div>
+<div class="card"><h3>Transcripts &amp; Summaries</h3><p>Searchable interaction records where processing is enabled.</p></div>
+<div class="card"><h3>Role-Based Access</h3><p>Permissions for administrators, supervisors and departments.</p></div>
+</div></div></section>
+
+<section id="demo" style="background:#0c1c30"><div class="wrap"><h2 data-i="h2b">Watch AI in Action</h2>
+<p class="sub">Try a live conversation with your microphone, or run the sample demo. <span class="tip" tabindex="0" data-t="Live mode needs your consent and a configured voice backend. Without one, your voice is only used to draw the waveform on your device and is never recorded or sent.">Privacy info</span></p>
+<div class="demo"><div class="card"><canvas id="wave"></canvas>
+<p id="st" role="status" aria-live="polite">Status: Ready</p>
+<label style="margin-top:8px"><input type="checkbox" id="vc" style="width:auto"> I consent to my microphone being used for this demo.</label>
+<div class="row" style="margin-top:12px"><button class="btn mint" id="vs">Start Conversation</button><button class="btn alt" id="vm" disabled>Mute</button><button class="btn alt" id="vx" disabled>Stop</button><button class="btn alt" id="vr" disabled>Restart</button></div></div>
+<div class="card"><span class="tag">Illustrative call</span><div id="log" aria-live="polite" style="margin-top:12px"></div></div></div></div></section>
+
+<section id="dashboard"><div class="wrap"><h2 data-i="h2c">One dashboard. Complete voice operations.</h2>
+<p><span class="tag">Demonstration data</span> <span class="sub">Live analytics appear only once an authorized backend is connected.</span></p>
+<div class="stats" style="margin-top:24px"><div class="card stat"><b id="s1">0</b><span>Total Calls</span></div><div class="card stat"><b id="s2">0</b><span>Successful Calls</span></div><div class="card stat"><b id="s3">0</b><span>Failed Calls</span></div><div class="card stat"><b id="s4">0</b><span>Average Call Duration</span></div></div>
+<div class="demo"><div class="card"><h3>Call Analytics</h3><div id="bars" style="padding-bottom:22px"></div></div>
+<div class="card"><h3>Call History</h3><table><thead><tr><th>Time</th><th>Department</th><th>Outcome</th></tr></thead><tbody id="ch"></tbody></table><p id="cp" style="margin-top:10px;color:var(--mut);font-size:14px"></p></div></div></div></section>
+
+<section id="pricing" class="lt"><div class="wrap"><h2 data-i="h2d">Size your deployment.</h2>
+<p class="sub">Estimate your monthly cost. <span class="tag">Approximate estimate, not an official quote</span></p>
+<div class="demo"><div class="card"><div class="f">
+<div><label for="c1">Expected monthly calls</label><input id="c1" type="number" min="0" value="5000"></div>
+<div><label for="c2">Average call duration (minutes)</label><input id="c2" type="number" min="0" step="0.5" value="3"></div>
+<div><label for="c3">Number of agents</label><input id="c3" type="number" min="0" value="5"></div>
+<div><label for="c4">AI services</label><select id="c4" style="width:100%"><option value="ai">AI Voice Agent + IVRS</option><option value="ivr">Keypad IVRS only</option></select></div>
+<div class="full"><label><input type="checkbox" id="c5" style="width:auto"> Call recording and transcripts</label></div></div></div>
+<div class="card"><div style="color:#4a617c;font-size:13px">Estimated monthly cost</div><div id="est" style="font-size:40px;font-weight:800">–</div><p id="brk"></p><p style="margin-top:10px;font-size:12px">Rates are adjustable placeholders in the page settings. Final pricing depends on your infrastructure, languages and integrations.</p><a class="btn" href="#contact" style="margin-top:12px">Request an exact quote</a></div></div></div></section>
+
+<section id="faq"><div class="wrap"><h2 data-i="h2e">Questions before deployment.</h2>
+<input id="fq" type="search" placeholder="Search questions" aria-label="Search FAQs"><div class="chips" id="fc"></div><div id="fl"></div><p id="fe" hidden class="sub">No matching questions. Try another word or contact us.</p></div></section>
+
+<section id="contact" class="lt"><div class="wrap"><h2 data-i="h2f">Make every call count.</h2>
+<div class="row" style="margin:0 0 20px"><button class="btn" data-mode="Book a Demo">Book a demo</button><button class="btn alt" style="color:#0b1b2f;border-color:#9fb3c8" data-mode="Request a Callback">Request a callback</button><button class="btn alt" style="color:#0b1b2f;border-color:#9fb3c8" data-mode="Contact Support">Contact support</button></div>
+<div class="demo"><form class="card" id="cf" novalidate><div class="f">
+<div><label for="n">Full Name</label><input id="n" autocomplete="name"><div class="err"></div></div>
+<div><label for="e">Email Address</label><input id="e" type="email" autocomplete="email"><div class="err"></div></div>
+<div><label for="p">Mobile Number</label><input id="p" type="tel" autocomplete="tel" placeholder="+91 …"><div class="err"></div></div>
+<div><label for="co">Company Name</label><input id="co" autocomplete="organization"><div class="err"></div></div>
+<div class="full"><label for="sv">Service Required</label><select id="sv" style="width:100%"><option>Book a Demo</option><option>Request a Callback</option><option>Contact Support</option><option>AI Voice Agent</option><option>Shikhara IVRS</option><option>Solution Estimator</option></select></div>
+<div class="full"><label for="ms">Message</label><textarea id="ms" rows="4"></textarea><div class="err"></div></div>
+<input id="hp" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+<div class="full"><label style="font-weight:400"><input type="checkbox" id="cn" style="width:auto"> I agree that Shikhara Projects may use these details to respond to my enquiry.</label><div class="err"></div></div>
+<div class="full"><button class="btn" type="submit" id="sb">Send enquiry</button></div></div><div id="res" role="status" aria-live="polite"></div></form>
+<div class="card cd"><h3>Contact details</h3><p>ivrs@shikharaprojects.in <button class="copy" data-c="ivrs@shikharaprojects.in">Copy</button></p><p style="margin-top:10px">+91 99857 72543 <button class="copy" data-c="+91 99857 72543">Copy</button></p><p style="margin-top:10px">www.shikharaprojects.in <button class="copy" data-c="www.shikharaprojects.in">Copy</button></p></div></div></div></section>
+</main>
+<footer><div class="wrap"><b style="color:#fff">SHIKHARA IVRS</b><br>Enterprise voice AI, intelligent IVRS and telephony integration by Shikhara Projects.<br>© 2026 Shikhara Projects. Voice AI · Intelligent IVRS · Enterprise telephony</div></footer>
+
+<button id="cb" aria-label="Open chat">💬</button>
+<div id="cw" role="dialog" aria-label="Chat"><header><span>Shikhara Assistant</span><button class="copy" id="cx" aria-label="Close chat">✕</button></header><div id="cm" aria-live="polite"></div><form id="cfm"><input id="ci" aria-label="Your question" placeholder="Ask about our services"><button class="btn">Send</button></form></div>
+
+<script src="script.js"></script></body></html>
